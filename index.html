@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>E-Commerce Store</title>
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css"
+      integrity="sha512-ApSLB1Pd3/bZN8fWB/RG9YhN/7bd9Hkf3AGaE2mPfebjrxagjuBtx2GcgdqIlJkUzwylBo61r9Xa9NmgBI0swA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <link rel="stylesheet" href="style/style.css" />
+  </head>
+
+  <body>
+    <!-- ========================== Navbar ========================== -->
+
+    <header class="navbar">
+      <div class="container">
+        <h1>
+          <a href="#home">Shopping</a>
+        </h1>
+
+        <nav>
+          <ul>
+            <li>
+              <a href="#home">Home</a>
+            </li>
+
+            <li>
+              <a href="#products">Products</a>
+            </li>
+          </ul>
+        </nav>
+
+        <div class="actions">
+          <a href="#" id="cart-btn">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <span id="cart-count" class="cart-count">0</span>
+          </a>
+
+          <a href="#">
+            <i class="fa-solid fa-user"></i>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- ========================== Hero ========================== -->
+
+    <section id="home" class="hero">
+      <div class="hero-overlay"></div>
+
+      <div class="container hero-content">
+        <div class="hero-text">
+          <span class="hero-badge">
+            <i class="fa-solid fa-bag-shopping"></i>
+            Your Shopping Experience
+          </span>
+
+          <h2>
+            Your Product.
+            <span>Your Choice.</span>
+            Your Style.
+          </h2>
+
+          <p>
+            Discover your favorite products, choose what you love, add it to
+            your cart, and enjoy the ultimate shopping experience.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#products" class="btn primary-btn">
+              Shop Now
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+
+            <a href="#products" class="btn secondary-btn">
+              <i class="fa-solid fa-bag-shopping"></i>
+              Explore Products
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================== Products ========================== -->
+
+    <section id="products" class="products-section">
+      <div class="container">
+        <!-- Section Header -->
+
+        <div class="section-header">
+          <div>
+            <span class="section-badge">Explore</span>
+            <h2>Featured Products</h2>
+          </div>
+        </div>
+
+        <!-- ========================== Filter ========================== -->
+
+        <div class="products-filter">
+          <!-- Search -->
+
+          <div class="search-box">
+            <i class="fa-solid fa-magnifying-glass"></i>
+
+            <input
+              type="text"
+              id="search-input"
+              placeholder="Search products..."
+            />
+          </div>
+
+          <!-- Filters -->
+
+          <div class="filter-options">
+            <!-- Category -->
+
+            <select id="category-filter">
+              <option value="all">All Categories</option>
+              <option value="Shoes">Shoes</option>
+              <option value="Clothes">Clothes</option>
+              <option value="Bags">Bags</option>
+              <option value="Electronics">Electronics</option>
+              <option value="Accessories">Accessories</option>
+            </select>
+
+            <!-- Rating -->
+
+            <select id="rating-filter">
+              <option value="all">All Ratings</option>
+              <option value="4">4★ & Above</option>
+              <option value="4.5">4.5★ & Above</option>
+              <option value="4.8">4.8★ & Above</option>
+            </select>
+
+            <!-- Price -->
+
+            <select id="price-sort">
+              <option value="default">Price</option>
+              <option value="low-high">Price: Low to High</option>
+              <option value="high-low">Price: High to Low</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- ========================== Products Grid ========================== -->
+
+        <div class="products-grid" id="products-grid">
+          <!-- Products Cards -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================== Cart Section ========================== -->
+
+    <section id="cart" class="cart-section hidden">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-badge">Shopping</span>
+            <h2>Your Cart</h2>
+          </div>
+
+          <button id="back-to-products" class="btn secondary-btn">
+            <i class="fa-solid fa-arrow-left"></i>
+            Continue Shopping
+          </button>
+        </div>
+
+        <!-- Cart Items -->
+
+        <div id="cart-items" class="products-grid"></div>
+      </div>
+    </section>
+
+    <script src="index.js"></script>
+  </body>
+</html>
